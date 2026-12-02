@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { CalendarDays, ContactRound, LayoutGrid, MessageCircle } from "lucide-react";
 import koduWorkspace from "../assets/kodu-workspace.webp";
+import { AboutTeamSection } from "./about-team-section";
 import { ContactSection } from "./contact-section";
 import { FaqSection } from "./faq-section";
 import { LandingHeader, LandingLogo, TalkLink } from "./landing-navigation";
@@ -161,6 +162,7 @@ export function LandingPage() {
           </section>
 
           <FaqSection />
+          <AboutTeamSection />
           <ContactSection />
         </main>
 
